@@ -32,7 +32,6 @@ count_trees = |rows| {
   }
 }
 
-
 is_at_tree : Str, U64 -> Bool
 is_at_tree = |line, x| {
   row_bytes = line.to_utf8() 
